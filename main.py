@@ -1,8 +1,8 @@
 import os
 
 REVIEW = (
-    "Five stars: it trained me to wake at 6:29, "
-    "so its 6:30 shriek is now just a victory lap."
+    "★★★★★ It trained me to wake at 6:29, thumb hovering over snooze; "
+    "its 6:30 shriek is just a victory lap."
 )
 
 
